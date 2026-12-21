@@ -1,43 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main Page | Sourodeep Bhowmik</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sourodeep Bhowmik — Student Developer</title>
+  <meta name="description" content="Portfolio of Sourodeep Bhowmik, a student developer in Mississauga, ON. AI tools, full-stack web apps, and 1st place UNBOUND Hackathon winner." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%237cf5a4' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-     <nav>
-        <a href="index.html">
-            <span>Home</span>
-        </a>
-        <a href="projects.html">
-            <span>Projects</span>
-        </a>
-        <a href="contact.html">
-            <span>Contact</span>
-        </a>
-        <a href="portfolio.html">
-            <span>Photography Portfolio</span>
-        </a>
-    </nav>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
 
-    <h1>Hello, I'm Sourodeep</h1>
-    <p>Novice software developer & photographer in Grade 11 based in Canada</p>
-
-    <div class="experience">
-        <h2>Experience</h2>
-        <h3>FX Photography Club</h3>
-        <p><b>Event Photographer</b> <i>March 2025 - Present</i></p>
-        <p>Responsible for capturing high-quality images at various events and competitions.</p>
-        <h3>FX Yearbook Club</h3>
-        <p><b>Executive Photo Editor</b> <i>Starting in September 2026</i></p>
-        <p><b>General Member</b> <i>October 2025 - June 2026</i></p>
-        <p></p>
-        <h3>Xavier Physics Club</h3>
-        <p><b>Solvay Conference Photographer</b> <i>June 2026</i></p>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Sourodeep Bhowmik, home">
+        <span class="brand-mark">SB</span>
+        <span class="brand-text">Sourodeep<span class="dot">.</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
     </div>
+  </header>
 
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse"></span> Student Developer · Mississauga, ON</p>
+        <h1>Hi, I'm <span class="grad">Sourodeep Bhowmik</span>.<br />I build AI tools and web apps that solve real problems.</h1>
+        <p class="lead">
+          High school student at St. Francis Xavier Secondary School. I turn ideas into working products with
+          Python, Java, JavaScript and modern AI APIs — from an AI interview coach to an outreach agent that won
+          1st place at the UNBOUND Hackathon.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View my work</a>
+          <a class="btn btn-ghost" href="mailto:bhowmiksourodeep@gmail.com">Get in touch</a>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/sour-OS" target="_blank" rel="noopener">GitHub</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://linkedin.com/in/sourodeepbhowmik" target="_blank" rel="noopener">LinkedIn</a>
+          <span aria-hidden="true">/</span>
+          <a href="mailto:bhowmiksourodeep@gmail.com">Email</a>
+        </div>
+      </div>
 
+      <div class="hero-card reveal" aria-label="Highlights">
+        <div class="card-top">
+          <span class="status-dot"></span>
+          <span>Currently building with AI</span>
+        </div>
+        <div class="trophy">
+          <div class="trophy-icon" aria-hidden="true">★</div>
+          <div>
+            <strong>1st Place — UNBOUND Hackathon</strong>
+            <p>Waterloo Tech Week · University of Waterloo · Sept 2026</p>
+          </div>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <span class="num">3</span>
+            <span class="label">Hackathon &amp; team projects</span>
+          </div>
+          <div class="mini-stat">
+            <span class="num">4</span>
+            <span class="label">REST APIs integrated</span>
+          </div>
+          <div class="mini-stat">
+            <span class="num">5</span>
+            <span class="label">AI interviewer personas shipped</span>
+          </div>
+          <div class="mini-stat">
+            <span class="num">18h</span>
+            <span class="label">Volunteered at Hack the North</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section container" id="projects">
+      <div class="section-head reveal">
+        <p class="section-kicker">01 — Projects</p>
+        <h2>Things I've built</h2>
+        <p class="section-sub">Hackathon wins, full-stack apps, and course projects.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project-head">
+            <div class="project-num">01</div>
+            <div class="project-title-wrap">
+              <h3>LIRP — AI Interview Practice Tool</h3>
+              <p class="project-meta">Nov 2026 · LarpHacks 2026 (DevFest, University of Toronto) · 4-person team</p>
+            </div>
+            <span class="tag tag-live">Full-stack · Deployed</span>
+          </div>
+          <p class="project-desc">
+            A live web app that lets users rehearse job interviews against 5 distinct AI interviewer personas
+            across 7 core features.
+          </p>
+          <ul class="bullets">
+            <li>Built a dependency-free Node.js backend with the built-in <code>http</code> module, plus Gemini-powered question generation, answer grading and resume feedback.</li>
+            <li>Integrated 2 third-party AI APIs (Gemini, ElevenLabs) and proxied all calls server-side to keep API keys out of the browser.</li>
+            <li>Deployed to Render with a vanilla HTML/CSS/JavaScript front end, a 90-second timed pressure mode and real-time buzzword detection.</li>
+          </ul>
+          <div class="chips">
+            <span>Node.js</span><span>Gemini API</span><span>ElevenLabs</span><span>Vanilla JS</span><span>Render</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-head">
+            <div class="project-num">02</div>
+            <div class="project-title-wrap">
+              <h3>Autonomous Student Outreach Agent</h3>
+              <p class="project-meta">Sept 2026 · UNBOUND Hackathon, Waterloo Tech Week · 2-person team</p>
+            </div>
+            <span class="tag tag-win">★ 1st Place / 10 teams</span>
+          </div>
+          <p class="project-desc">
+            A Python and Streamlit web app that matches student resumes to job listings and generates
+            personalized outreach emails.
+          </p>
+          <ul class="bullets">
+            <li>Integrated the Remotive and RemoteOK REST APIs, deduplicating and ranking listings from 2 job boards into a single feed of 3 postings per search.</li>
+            <li>Used the Google Gemini API to parse resume text, compute candidate-to-job fit scores and generate tailored cold-outreach drafts.</li>
+            <li>Won 1st Place out of 10 teams at the UNBOUND Hackathon (Waterloo Tech Week).</li>
+          </ul>
+          <div class="chips">
+            <span>Python</span><span>Streamlit</span><span>Gemini API</span><span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-head">
+            <div class="project-num">03</div>
+            <div class="project-title-wrap">
+              <h3>CodeEats — Java Food Ordering System</h3>
+              <p class="project-meta">Aug 2026 · ICS4U Culminating Project · 4-person team</p>
+            </div>
+            <span class="tag">Console app</span>
+          </div>
+          <p class="project-desc">
+            A console-based food delivery simulation built in Java with a 7-class object-oriented architecture.
+          </p>
+          <ul class="bullets">
+            <li>Implemented the <code>Order</code> class with order creation, delivery fee calculation, itemized receipts, calorie tracking and file persistence via <code>BufferedWriter</code>.</li>
+            <li>Contributed to the 7-class OOP architecture with runtime data loaded from 10 structured text files.</li>
+            <li>Added input validation, order cancellation and order history.</li>
+          </ul>
+          <div class="chips">
+            <span>Java</span><span>OOP</span><span>File I/O</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-head reveal">
+        <p class="section-kicker">02 — Experience</p>
+        <h2>Where I've worked and volunteered</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sept 2026 — Present</div>
+          <div class="timeline-body">
+            <h3>Social Media Editor &amp; Mobile App Developer</h3>
+            <p class="org">Nudgebrands</p>
+            <ul class="bullets">
+              <li>QA tested an Android application in Android Studio, logging usability issues and delivering product feedback.</li>
+              <li>Drafted 10 ideas for ads and Google Play Store images to support social media campaigns.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sept 2026</div>
+          <div class="timeline-body">
+            <h3>Outreach Executive</h3>
+            <p class="org">SaugaHacks</p>
+            <ul class="bullets">
+              <li>Supported sponsorship and participant outreach, event promotion and engagement for a student-run hackathon.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sept 2026</div>
+          <div class="timeline-body">
+            <h3>Volunteer</h3>
+            <p class="org">Hack the North</p>
+            <ul class="bullets">
+              <li>Volunteered 18 hours over 3 days at Canada's largest student hackathon (1,000+ attendees), supporting event operations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sept 2025 — Present</div>
+          <div class="timeline-body">
+            <h3>Photography Executive</h3>
+            <p class="org">FX Yearbook Club</p>
+            <ul class="bullets">
+              <li>Photographed and edited images of 40+ school events and sports teams for the yearbook.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <p class="section-kicker">03 — Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>HTML/CSS</span><span>SQL</span>
+          </div>
+          <p class="skill-note">Java: 7-class OOP project · JavaScript: full-stack Node.js app</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Frameworks &amp; Tools</h3>
+          <div class="chips">
+            <span>Node.js</span><span>Streamlit</span><span>Flask</span><span>FastAPI</span><span>Android Studio</span><span>Git</span><span>GitHub</span><span>VS Code</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>AI &amp; APIs</h3>
+          <div class="chips">
+            <span>Google Gemini API</span><span>ElevenLabs API</span><span>REST APIs</span><span>Prompt Engineering</span>
+          </div>
+          <p class="skill-note">Gemini used in 2 projects · 4 REST APIs integrated</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Other</h3>
+          <div class="chips">
+            <span>App Testing</span><span>Social Media Management</span><span>Photography</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-head reveal">
+        <p class="section-kicker">04 — Education &amp; Awards</p>
+        <h2>Learning and recognition</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <p class="edu-date">Sept 2024 — June 2028</p>
+          <h3>St. Francis Xavier Secondary School</h3>
+          <p class="org">Mississauga, ON · Transportation SHSM</p>
+          <p class="edu-text">Relevant coursework: ICS3U (Introduction to Computer Science), ICS4U (Computer Science).</p>
+        </div>
+        <div class="edu-card award-card reveal">
+          <p class="edu-date">Sept 2026</p>
+          <h3><span aria-hidden="true">★</span> 1st Place Winner, UNBOUND Hackathon</h3>
+          <p class="org">Waterloo Tech Week · University of Waterloo</p>
+          <p class="edu-text">Won with the Autonomous Student Outreach Agent, built by a 2-person team.</p>
+        </div>
+      </div>
+
+      <div class="certs reveal">
+        <h3 class="certs-title">Certifications</h3>
+        <ul class="cert-list">
+          <li>
+            <span class="cert-name">SHSM Certifications — Flashpoint Training, Inc.</span>
+            <span class="cert-date">Nov 2026</span>
+            <span class="cert-detail">Effective Leadership Skills · Project Management · Customer Service</span>
+          </li>
+          <li>
+            <span class="cert-name">Intermediate First Aid with CPR-C &amp; AED — Lifesaving Society Ontario</span>
+            <span class="cert-date">Oct 2026 — Oct 2029</span>
+          </li>
+          <li>
+            <span class="cert-name">Responsible AI Foundations Professional Certificate</span>
+            <span class="cert-date">2026</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card reveal">
+        <p class="section-kicker">05 — Contact</p>
+        <h2>Let's build something together.</h2>
+        <p class="section-sub">
+          Open to internships, hackathon teams, and student projects. The fastest way to reach me is email.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:bhowmiksourodeep@gmail.com">bhowmiksourodeep@gmail.com</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/sourodeepbhowmik" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
+        <div class="contact-meta">
+          <span>Mississauga, ON</span>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/sour-OS" target="_blank" rel="noopener">github.com/sour-OS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Sourodeep Bhowmik</p>
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
